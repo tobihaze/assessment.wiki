@@ -6,3 +6,5 @@ Chrome でしか動作しません。
 
 - りんご
 - みかん
+
+[グーグルのサイト](http://www.google.com)
