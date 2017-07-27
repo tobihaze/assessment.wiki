@@ -9,8 +9,7 @@ Chrome でしか動作しません。
 
 [グーグルのサイト](http://www.google.com)
 
-改行
-改行
+改行  改行
 
 ### 診断結果
 [こちら](Results)
