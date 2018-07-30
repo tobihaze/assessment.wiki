@@ -9,6 +9,8 @@ Chrome でしか動作しません。
 
 [グーグルのサイト](http://www.google.com)
 
+*太字*
+
 改行  
 改行
 
